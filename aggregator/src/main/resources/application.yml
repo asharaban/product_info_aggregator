@@ -1,0 +1,29 @@
+server:
+  port: 8080
+
+upstream:
+  catalog:
+    base-url: http://localhost:8081/api/catalog
+    timeout-ms: 300
+  pricing:
+    base-url: http://localhost:8081/api/pricing
+    timeout-ms: 500
+  availability:
+    base-url: http://localhost:8081/api/availability
+    timeout-ms: 500
+  customer:
+    base-url: http://localhost:8081/api/customer
+    timeout-ms: 300
+
+aggregation:
+  thread-pool-size: 10
+
+spring:
+  jackson:
+    default-property-inclusion: non_null
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,info

@@ -1,0 +1,17 @@
+server:
+  port: 8081
+
+mock:
+  upstream:
+    catalog:
+      latency-ms: 50
+      reliability-percent: 99.9
+    pricing:
+      latency-ms: 80
+      reliability-percent: 99.5
+    availability:
+      latency-ms: 100
+      reliability-percent: 98.0
+    customer:
+      latency-ms: 60
+      reliability-percent: 99.0
